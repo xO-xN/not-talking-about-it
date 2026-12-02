@@ -1,0 +1,9 @@
+{
+  "messages": {
+    "error": "演奏者身份不可用：",
+    "ready": "演奏者已连接",
+    "waiting": "正在连接演奏者身份…"
+  },
+  "projectId": "not-talking-about-it-pnds-0b0b7d1ec62454555dbb8775a9138119",
+  "recordingPerformer": "演奏者"
+}
